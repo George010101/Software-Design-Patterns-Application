@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.dealership.proxy.CreditBureauProxyTest
+-------------------------------------------------------------------------------
+Tests run: 0, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.140 s -- in com.dealership.proxy.CreditBureauProxyTest

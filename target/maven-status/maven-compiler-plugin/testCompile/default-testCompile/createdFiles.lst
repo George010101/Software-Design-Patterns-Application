@@ -1,0 +1,14 @@
+com\dealership\builder\CarBuilderTest$CompleteBuild.class
+com\dealership\decorator\PricingDecoratorTest.class
+com\dealership\builder\CarBuilderTest$Validation.class
+com\dealership\proxy\CreditBureauProxyTest.class
+com\dealership\decorator\PricingDecoratorTest$BaseMsrpTests.class
+com\dealership\proxy\CreditBureauProxyTest$ValidSsn.class
+com\dealership\decorator\PricingDecoratorTest$DealershipMarkupTests.class
+com\dealership\builder\CarBuilderTest$IncompleteBuild.class
+com\dealership\decorator\PricingDecoratorTest$StackingTests.class
+com\dealership\decorator\PricingDecoratorTest$LuxuryTaxTests.class
+com\dealership\proxy\CreditBureauProxyTest$Integration.class
+com\dealership\builder\CarBuilderTest.class
+com\dealership\decorator\PricingDecoratorTest$TradeInTests.class
+com\dealership\proxy\CreditBureauProxyTest$InvalidSsn.class

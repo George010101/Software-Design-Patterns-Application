@@ -1,0 +1,17 @@
+com\dealership\decorator\BaseMsrpPricing.class
+com\dealership\decorator\PricingComponent.class
+com\dealership\proxy\EquifaxCreditBureau.class
+com\dealership\builder\Car.class
+com\dealership\decorator\TradeInDiscount.class
+com\dealership\builder\Chassis.class
+com\dealership\decorator\DealershipMarkup.class
+com\dealership\DealershipDemo.class
+com\dealership\builder\CarBuilder.class
+com\dealership\builder\Engine.class
+com\dealership\decorator\PricingDecorator.class
+com\dealership\proxy\ICreditBureau.class
+com\dealership\proxy\CreditCheckResult.class
+com\dealership\decorator\LuxuryTax.class
+com\dealership\builder\Tire.class
+com\dealership\builder\InteriorPackage.class
+com\dealership\proxy\CreditBureauProxy.class
