@@ -1,6 +1,6 @@
-# Title: Custom Car Configurator & Dealership Engine
-# Authors: Georg Thamer Francis and Said JRAD
-# Topic: Software Design Patterns
+##Title: Custom Car Configurator & Dealership Engine
+## Authors: Georg Thamer Francis and Said JRAD
+## Topic: Software Design Patterns
 
 This is a **Java 17 Maven** which resembles a custom car configurator and dealership engine. project employs 3 GoF software design patterns:
 1- Builder (car configurator)
